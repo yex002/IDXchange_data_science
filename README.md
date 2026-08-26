@@ -14,6 +14,7 @@
 - `07_app.ipynb` contains the model training process for the Streamlit application.
 - `app.py` implements the Streamlit application.
 - `house_price_model.pkl` is the trained model used by the Streamlit application.
+- `requirement.txt` lists the dependencies required to run app.py
 
 
 ## Dataset Overview
