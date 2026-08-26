@@ -2,20 +2,14 @@ import streamlit as st
 import pandas as pd
 import joblib
 import plotly.express as px
-# 做一个更完整的app
 
-# 注意这里模型最后应该做整体的fit
-
-# home - 介绍我们的信息的
 st.set_page_config(
     page_title="Housing Price Prediction",
     page_icon="🏠",
     layout="wide"
 )
 
-# =========================
 # Sidebar Navigation
-# =========================
 st.sidebar.title("Navigation")
 
 page = st.sidebar.selectbox(
@@ -73,8 +67,6 @@ elif page == "💰 Prediction":
             st.success(f"Estimated House Price: ${prediction:,.2f}")
 
 elif page == "🔍 EDA Analysis":
-    # data explore之类的介绍:比如现有模型的一些图之类的
-    # 主题就是home,EDA， model的介绍以及prediction
     st.title("🔍 Exploratory Data Analysis")
     df=pd.read_csv(r"C:\Users\23035\cleaned_dataset.csv")
     map_df = df.dropna(
